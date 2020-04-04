@@ -1,1 +1,1 @@
-Power by [小恐龙工作室](xkonglong.com)
+Power by [小恐龙工作室](http://xkonglong.com)
